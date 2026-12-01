@@ -1,0 +1,16 @@
+{
+  "algorithm": "sha256",
+  "bytecode_seal": "c038133745b67d96ef405fc1239c8c05b7cfd60a940b134e45f9b7642978458f",
+  "files": {
+    "__init__.py": "ccbfa826d0f78895d619bf5131aa7d75a715d67b39cc372bba39d8960cbe6553",
+    "constraints.py": "d3aa5fcfa0cbf101ebfb7b0a8f984892fd9e92b2daca8c405c44352a17c689db",
+    "nodes_diag.py": "edef1f929ae845b9d730e12d15c69248d892d09c01afaffa315b7772b7439fed",
+    "nodes_planner.py": "358667313ea9cfb213ce616abf09b13b04c8fb8153c9ee3d45efa554332c04fb",
+    "nodes_sink.py": "2f8d01b61ed7e7a2f94cb5f8b2fe8ae3647f481ca025fb2c8e5d7eb75ce22a63",
+    "pyproject.toml": "8c7ee0f257ac0bbb173223c98c8131be1b3ebdbca079c945ff41ae5069ee7423",
+    "reseal.py": "3c70ba81f33e386e07de4ae597c97466e895f53cea71f0944847ab472c568bf8",
+    "seal.py": "e1ef9403baec72786ba522f47c7e74de32ee00d4f57174b8fe663a852ea260aa"
+  },
+  "package": "h3-toolkit",
+  "seal_version": 2
+}
