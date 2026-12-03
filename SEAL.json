@@ -1,15 +1,16 @@
 {
   "algorithm": "sha256",
-  "bytecode_seal": "c038133745b67d96ef405fc1239c8c05b7cfd60a940b134e45f9b7642978458f",
+  "bytecode_seal": "1e3d5f6e51c2ac95c5489fbf157d2137653a02f68fed6561b4160f06ceb6b731",
   "files": {
-    "__init__.py": "ccbfa826d0f78895d619bf5131aa7d75a715d67b39cc372bba39d8960cbe6553",
+    "__init__.py": "1b36f36aa6f923cc3177b536006d9ab37c9878da45baed60c0709b1e4c9b7df0",
     "constraints.py": "d3aa5fcfa0cbf101ebfb7b0a8f984892fd9e92b2daca8c405c44352a17c689db",
     "nodes_diag.py": "edef1f929ae845b9d730e12d15c69248d892d09c01afaffa315b7772b7439fed",
     "nodes_planner.py": "358667313ea9cfb213ce616abf09b13b04c8fb8153c9ee3d45efa554332c04fb",
     "nodes_sink.py": "2f8d01b61ed7e7a2f94cb5f8b2fe8ae3647f481ca025fb2c8e5d7eb75ce22a63",
+    "nodes_temp_host.py": "73b910145124fa04196b708fc67c24c3b60eec637a5104d72c6bc9ec327f7829",
     "pyproject.toml": "8c7ee0f257ac0bbb173223c98c8131be1b3ebdbca079c945ff41ae5069ee7423",
     "reseal.py": "3c70ba81f33e386e07de4ae597c97466e895f53cea71f0944847ab472c568bf8",
-    "seal.py": "e1ef9403baec72786ba522f47c7e74de32ee00d4f57174b8fe663a852ea260aa"
+    "seal.py": "b97ad2eb336026b7a3d4a27d61fbe5b561065a1e0b76916f4b2d7a232054ae41"
   },
   "package": "h3-toolkit",
   "seal_version": 2

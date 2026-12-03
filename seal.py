@@ -143,6 +143,7 @@ def fingerprint() -> str:
     hence a different semantic set.
     """
     from . import nodes_sink
+    from . import nodes_temp_host
 
     digest = hashlib.sha256()
     digest.update(f"seal-v{SEAL_VERSION}".encode())
@@ -154,6 +155,12 @@ def fingerprint() -> str:
         nodes_sink._emit,
         nodes_sink._pick,
         nodes_sink.H3AssetSink.execute,
+        nodes_temp_host._target_parts,
+        nodes_temp_host._chunk_header,
+        nodes_temp_host._read_reply,
+        nodes_temp_host._send,
+        nodes_temp_host._materialize,
+        nodes_temp_host.H3TempHostUpload.execute,
     )
     for target in targets:
         digest.update(getattr(target, "__qualname__", "?").encode())
