@@ -1,0 +1,13 @@
+{
+  "algorithm": "sha256",
+  "bytecode_seal": "a131eacb43376d525550b10a9bdc6837d6213d287e0a0efd970de35502909347",
+  "files": {
+    "__init__.py": "8a6f2f633746026908a290075565197d902f95d8de5e7cedbcf14fd81b5b41c5",
+    "nodes_video_host.py": "d9c9070fbf2e19c9042a5a36ee21391d60021801282f21eac788c391b3fd71cc",
+    "pyproject.toml": "88913797b5935992ee04751fee9973f03f92e1fe1de4677df176634018d2d6f0",
+    "reseal.py": "3c70ba81f33e386e07de4ae597c97466e895f53cea71f0944847ab472c568bf8",
+    "seal.py": "a9661d805aa825f72301153b4495775ef16a06b45cd67cfefd82531d9e6add77"
+  },
+  "package": "h3-toolkit",
+  "seal_version": 2
+}
